@@ -47,4 +47,8 @@ Current Progress:
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
