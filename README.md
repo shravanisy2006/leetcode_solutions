@@ -24,6 +24,7 @@ Current Progress:
 | [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0904-fruit-into-baskets](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ Current Progress:
 | [0018-4sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0977-squares-of-a-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
@@ -40,6 +42,7 @@ Current Progress:
 | [0018-4sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
