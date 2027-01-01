@@ -22,6 +22,7 @@ Current Progress:
 | [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
+| [0904-fruit-into-baskets](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,6 +43,7 @@ Current Progress:
 | ------- |
 | [0001-two-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
 ## Quicksort
 |  |
 | ------- |
@@ -63,6 +65,7 @@ Current Progress:
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
 ## Binary Search
 |  |
 | ------- |
