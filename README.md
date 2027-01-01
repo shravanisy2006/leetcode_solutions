@@ -21,6 +21,7 @@ Current Progress:
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 ## Two Pointers
 |  |
 | ------- |
@@ -70,4 +71,9 @@ Current Progress:
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
