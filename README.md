@@ -56,6 +56,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shravanisy2006/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/shravanisy2006/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -99,4 +100,12 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/shravanisy2006/leetcode_solutions/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/shravanisy2006/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
