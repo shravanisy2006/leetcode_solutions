@@ -23,6 +23,7 @@ Current Progress:
 | [0209-minimum-size-subarray-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0904-fruit-into-baskets](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -38,6 +39,7 @@ Current Progress:
 | [0016-3sum-closest](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,4 +81,28 @@ Current Progress:
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
