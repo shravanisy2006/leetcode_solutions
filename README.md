@@ -19,6 +19,7 @@ Current Progress:
 | [0016-3sum-closest](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 ## Two Pointers
 |  |
 | ------- |
@@ -26,14 +27,24 @@ Current Progress:
 | [0016-3sum-closest](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0001-two-sum) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
