@@ -39,6 +39,7 @@
 | [0001-two-sum](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0904-fruit-into-baskets](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shravanisy2006/leetcode_solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Quicksort
 |  |
 | ------- |
@@ -55,6 +56,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shravanisy2006/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shravanisy2006/leetcode_solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shravanisy2006/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/shravanisy2006/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
